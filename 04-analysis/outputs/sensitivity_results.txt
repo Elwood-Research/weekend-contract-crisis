@@ -1,0 +1,1 @@
+{'Full Sample': np.float64(1.2263628131474622), 'Large Facilities Only (>=50)': np.float64(1.2985995768752563), 'Excluding COVID Surges': np.float64(1.23937990197283)}

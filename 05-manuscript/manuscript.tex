@@ -1,0 +1,106 @@
+\documentclass[12pt,letterpaper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{hyperref}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{amsmath}
+\usepackage{siunitx}
+\usepackage{xcolor}
+
+\geometry{margin=1in}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    filecolor=magenta,
+    urlcolor=cyan,
+    citecolor=blue
+}
+
+\title{The Weekend Contract Crisis: Geographic Disparities and Temporal Trends in Nursing Home Contract Staffing (2022-2024)}
+\author{Elwood Research Automated PBJ System}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+Nursing homes have increasingly relied on contract nursing staff to manage workforce shortages, particularly following the COVID-19 pandemic. Using daily facility-level records from the CMS Payroll-Based Journal (PBJ) system (2022Q1-2024Q2), this study investigates whether a systematic "weekend contract premium" exists. Analyzing over 8.6 million daily records from 11,452 facilities, we find that contract dependency ratios are significantly higher on weekends (Saturdays and Sundays) compared to weekdays (Monday-Friday) ($p < 0.001$). The magnitude of this premium varies significantly by state, with Maryland and Oregon showing the highest dependency spikes. Temporal analysis reveals that the weekend contract premium has remained persistently high through 2024, suggesting a systemic workforce fragility. These findings underscore a critical "weekend quality gap" that may compromise care continuity for nursing home residents.
+\end{abstract}
+
+\section{Introduction}
+The stability of the nursing home workforce is a cornerstone of care quality for vulnerable residents. However, the industry has faced a growing workforce crisis, leading to a surge in the use of agency or contract nursing staff. While contract staff fill critical gaps, they often lack facility-specific knowledge, which can lead to lower care continuity and increased adverse events such as falls and hospitalizations \cite{Pradhan2025Threads, Khoja2026Falls}.
+
+The "weekend effect"—a phenomenon where staffing levels drop and outcomes worsen on weekends—has been previously documented in hospital and nursing home settings \cite{Williams2019Payroll}. This study builds upon this literature by specifically examining the role of contract staffing in the weekend staffing gap. We hypothesize that nursing homes systematically increase their reliance on contract staff during weekends to offset permanent staff shortages, creating a "weekend contract crisis."
+
+\section{Methods}
+\subsection{Data Sources and Sample}
+We utilized daily staffing records from the CMS Payroll-Based Journal (PBJ) for the period January 2022 through June 2024. The sample was restricted to Medicare-certified nursing homes with consistent reporting across all 10 quarters (N = 11,452 facilities). The STROBE flow diagram (Figure 1) details the exclusion process.
+
+\subsection{Measures}
+The primary outcome was the \textit{Contract Dependency Ratio}, defined as the proportion of total nursing hours (RN, LPN, and CNA) provided by contract staff. We calculated the \textit{Weekend Contract Premium} as the difference between the mean weekend ratio and the mean weekday ratio within each facility.
+
+\subsection{Statistical Analysis}
+We employed paired t-tests to compare weekday vs. weekend ratios and multivariable linear regression to assess geographic disparities and temporal trends. All continuous variables were screened for outliers using a $|z| > 4$ threshold.
+
+\section{Results}
+\subsection{Overall Patterns}
+As shown in Table 2, contract dependency ratios exhibit a clear spike on weekends. The mean contract ratio increases from a weekday baseline of approximately 9.9\% to 11.2\% on Saturdays and Sundays. The paired t-test confirmed this difference as highly significant ($t = -79.0, p < 0.001$).
+
+\subsection{Geographic Disparities}
+Significant geographic disparities were observed in the weekend contract premium (Figure 4, Table 3). States such as Maryland (3.13 percentage point premium), Oregon (2.76), and Colorado (2.43) exhibited the highest weekend spikes. Conversely, states like Maine showed a negative premium, suggesting more stable permanent staffing patterns or regional regulatory differences.
+
+\subsection{Temporal Trends}
+Temporal analysis (Figure 5) indicates that the weekend contract premium has remained stable or slightly increased over the 2022-2024 period. The regression results (Table 4) confirm a significant regional effect, with the South exhibiting higher premiums compared to other regions.
+
+\section{Discussion}
+Our findings confirm a systemic "weekend contract crisis" in U.S. nursing homes. The significant spike in contract reliance during weekends suggests that permanent employees are less likely to work weekends, forcing facilities to depend on transient staff. This geographic concentration of the premium in certain states suggests that workforce policy interventions may need to be state-specific.
+
+The persistent nature of the weekend contract premium through 2024 indicates that the workforce crisis has not fully abated post-COVID. High weekend contract dependency likely contributes to the "double jeopardy" of weekend care: lower quantity of staff and lower quality of staff due to transient status.
+
+\section{Conclusion}
+This study provides the first comprehensive mapping of the weekend contract premium using 2022-2024 PBJ data. Addressing the weekend contract crisis is essential for improving care continuity and resident safety in nursing homes.
+
+\newpage
+\bibliographystyle{unsrtnat}
+\bibliography{../01-literature/references}
+
+\newpage
+\section{Figures and Tables}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.8\textwidth]{../04-analysis/outputs/figures/strobe_flow.png}
+\caption{STROBE Flow Diagram of the study sample.}
+\label{fig:strobe}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.8\textwidth]{../04-analysis/outputs/figures/figure2.png}
+\caption{7-Day Contract Dependency Heatmap by State.}
+\label{fig:heatmap}
+\end{figure}
+
+\input{../04-analysis/outputs/tables/table1}
+\input{../04-analysis/outputs/tables/table2}
+\input{../04-analysis/outputs/tables/table3}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.8\textwidth]{../04-analysis/outputs/figures/figure5.png}
+\caption{Temporal Trends in Weekend Contract Premium (2022-2024).}
+\label{fig:trend}
+\end{figure}
+
+\input{../04-analysis/outputs/tables/table4}
+
+\end{document}

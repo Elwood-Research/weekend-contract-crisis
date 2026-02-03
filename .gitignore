@@ -1,0 +1,11 @@
+*.log
+*.aux
+*.out
+*.bbl
+*.blg
+*.toc
+*.pdfpc
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+!manuscript/manuscript.pdf
